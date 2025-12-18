@@ -1,0 +1,166 @@
+/* ---- Simplified Stylesheet ---- */
+
+/* ---- Base layout and Typography ---- */
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4; /* Light background */
+    color: #333;
+}
+
+/* Global reset for box model */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* ---- Layout container ---- */
+.main-wrapper {
+    max-width: 900px;
+    margin: 0 auto; /* Center the content */
+    padding: 0 10px;
+}
+
+/* ---- Card container ---- */
+.card {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* ---- Headings & text ---- */
+h1, h2, h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+p {
+    margin: 5px 0;
+}
+
+.muted {
+    color: #666;
+    font-size: 0.9em;
+}
+
+/* ---- Links ---- */
+a {
+    color: #007bff; /* Simple blue link */
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ---- Buttons and Inputs ---- */
+select,
+input[type="text"],
+input[type="number"],
+input[type="date"],
+input[type="password"] {
+    display: block;
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    margin: 5px 0 10px;
+}
+
+.button-container {
+    display: block;
+    margin: 15px 0;
+}
+
+.button-container input[type="submit"] {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    background-color: #007bff; /* Primary color */
+    color: #fff;
+    cursor: pointer;
+}
+
+.btn {
+    display: inline-block;
+    padding: 8px 12px;
+    margin-right: 10px;
+    border: 1px solid #007bff;
+    background: #fff;
+    color: #007bff;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background-color: #e9ecef;
+}
+
+/* ---- Tables ---- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 8px;
+    border: 1px solid #ddd;
+    text-align: left;
+    font-size: 0.9em;
+}
+
+th {
+    background-color: #eee;
+    font-weight: bold;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* ---- Numeric alignment ---- */
+th.num,
+td.num {
+    text-align: right;
+}
+
+/* ---- Notices / Messages ---- */
+.error {
+    padding: 10px;
+    border: 1px solid #dc3545;
+    background-color: #f8d7da;
+    color: #721c24;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.success {
+    padding: 10px;
+    border: 1px solid #28a745;
+    background-color: #d4edda;
+    color: #155724;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.notice {
+    padding: 10px;
+    border: 1px solid #ffc107;
+    background-color: #fff3cd;
+    color: #856404;
+    margin-top: 15px;
+}
+
+/* ---- Page footer (nav buttons at bottom) ---- */
+.page-footer {
+    margin-top: 20px;
+    padding-top: 10px;
+    border-top: 1px solid #ccc;
+}
